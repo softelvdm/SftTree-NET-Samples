@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xml>
+  <Topic ID="title1" Desc="Title for the first item">
+    <Checkbox ID="check1" Desc="Option 1" Status="1" />
+    <Checkbox ID="check2" Desc="Option 2" Status="0" />
+    <Checkbox ID="check3" Desc="Option 3" Status="1" />
+  </Topic>
+  <Topic ID="title2" Desc="Title for the second item">
+    <Radiobutton ID="radio1" Desc="Option 1" Status="1" />
+    <Radiobutton ID="radio2" Desc="Option 2" Status="0" />
+    <Radiobutton ID="radio3" Desc="Option 3" Status="0" />
+  </Topic>
+</xml>

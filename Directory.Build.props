@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <SftTreeNETBin Condition="'$(SftTreeNETBin)' == ''">$(MSBuildProgramFiles32)\Softelvdm\SftTree NET 3.0\Bin</SftTreeNETBin>
+  </PropertyGroup>
+</Project>
