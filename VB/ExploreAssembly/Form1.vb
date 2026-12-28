@@ -256,9 +256,9 @@ End Sub
 Private Sub DumpValues(ByVal o As Object)
     Dim api() As PropertyInfo = o.GetType().GetProperties()
     For Each pi As PropertyInfo In api
-        Dim s As String
-        On Error Resume Next
-        pi.GetValue(o, New Object() {})
+        Dim t As Object = pi.GetValue(o, New Object() {})
+        Dim s As String = "(null)"
+        If Not t Is Nothing Then s = t.ToString()
         Debug.Write(" " & pi.Name & " " & s)
     Next
     Dim afi() As FieldInfo = o.GetType().GetFields()
